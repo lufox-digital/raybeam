@@ -1,7 +1,7 @@
 # Raybeam
 
 [![Template Drift](https://github.com/lufox-digital/raybeam/actions/workflows/check-template-drift.yml/badge.svg)](https://github.com/lufox-digital/raybeam/actions/workflows/check-template-drift.yml)
-[![managed by netresearch/.github templates](https://img.shields.io/badge/template-netresearch%2F.github-2563EB?logo=github)](https://github.com/lufox-digital/.github/tree/main/templates/go-app)
+[![managed by lufox-digital/.github templates](https://img.shields.io/badge/template-lufox--digital%2F.github-2563EB?logo=github)](https://github.com/lufox-digital/.github/tree/main/templates/go-app)
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/netresearch/raybeam.svg)](https://pkg.go.dev/github.com/netresearch/raybeam)
 [![CI Status](https://github.com/lufox-digital/raybeam/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/raybeam/actions/workflows/ci.yml)
