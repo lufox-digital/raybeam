@@ -802,6 +802,10 @@ See [Security Documentation](security.md) for comprehensive security guidance.
 
 ### Docker Upgrade
 
+A deployment from before 2026-12-04 still names the image under the former
+organisation. Change `image:` in `docker-compose.yml` to
+`ghcr.io/lufox-digital/raybeam` first; a pull alone does not change it.
+
 ```bash
 # Pull latest image
 docker pull ghcr.io/lufox-digital/raybeam:latest
