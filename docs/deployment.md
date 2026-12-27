@@ -803,9 +803,11 @@ See [Security Documentation](security.md) for comprehensive security guidance.
 ### Docker Upgrade
 
 A deployment from before 2026-12-04 still names the image under the former
-organisation. In the `image:` line of `docker-compose.yml`, change only
-`ghcr.io/netresearch/` to `ghcr.io/lufox-digital/` first, and keep the tag. A pull
-alone does not change the address.
+organisation, and a pull alone does not change that. If it uses the tag
+`latest`, change `ghcr.io/netresearch/` to `ghcr.io/lufox-digital/` in the
+`image:` line of `docker-compose.yml` first. If it pins a version from before that date, keep
+the old address until you move to a newer version, because most older tags exist
+only there.
 
 ```bash
 # Pull the image that docker-compose.yml names
