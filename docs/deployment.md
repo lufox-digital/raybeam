@@ -803,12 +803,13 @@ See [Security Documentation](security.md) for comprehensive security guidance.
 ### Docker Upgrade
 
 A deployment from before 2026-12-04 still names the image under the former
-organisation. Change `image:` in `docker-compose.yml` to
-`ghcr.io/lufox-digital/raybeam` first; a pull alone does not change it.
+organisation. In the `image:` line of `docker-compose.yml`, change only
+`ghcr.io/netresearch/` to `ghcr.io/lufox-digital/` first, and keep the tag. A pull
+alone does not change the address.
 
 ```bash
-# Pull latest image
-docker pull ghcr.io/lufox-digital/raybeam:latest
+# Pull the image that docker-compose.yml names
+docker compose pull raybeam
 
 # Stop current container
 docker compose stop raybeam
