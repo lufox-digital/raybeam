@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/go-ldap/ldap/v3 v3.4.15
 	github.com/gofiber/fiber/v3 v3.8.0
-	github.com/netresearch/simple-ldap-go v1.23.1
+	github.com/netresearch/simple-ldap-go v1.23.2
 	github.com/spf13/cobra v1.10.2
 	github.com/testcontainers/testcontainers-go v0.45.0
 	github.com/testcontainers/testcontainers-go/modules/openldap v0.45.0
